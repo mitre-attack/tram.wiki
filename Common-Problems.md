@@ -4,6 +4,9 @@ Check that the data was loaded properly into the database. Upon install, `tram.d
 * `sqlite3 tram.db`
 * `SELECT * FROM true_positives;`
 
+### Report submitted and in queue, but never analyzed
+Some websites do not like TRAM scraping their content, causing errors on the backend, and leaving the report in the queue. We are working to add better error-handling, and a way to remove reports from the queue. 
+
 
 
 
