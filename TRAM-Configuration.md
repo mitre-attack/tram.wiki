@@ -9,7 +9,7 @@ build: True
 json_file: enterprise-attack.json
 ```
 A few key things to note:
-* Host: the IP address TRAM is available at. 
+* Host: the IP address TRAM is available at
 * Port: the port you serve TRAM on
 * Taxii-local: 
    * (default) Taxii-server: sets the config to build the database from TAXII
@@ -25,7 +25,7 @@ If you try running TRAM behind a proxy, get an SSL error, or do not want to reac
 1. Download the JSON from here: https://raw.githubusercontent.com/mitre/cti/master/enterprise-attack/enterprise-attack.json
 2. Save the JSON in the tram/models directory
 3. Edit the tram/conf/config.yaml to 
-   1. taxii-local: json-local 
+   1. taxii-local: local-json 
    1. build: True 
 4. run the program python tram.py
 5. the database will then be built using the JSON
